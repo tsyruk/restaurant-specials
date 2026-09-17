@@ -39,7 +39,7 @@ html, body {
   bottom: 30px;
   transform: translateX(-50%);
   width: min(90%, 500px);
-  background: rgba(0,0,0,.78);
+  background: rgba(0,0,0,.80);
   color: white;
   padding: 18px 20px;
   border-radius: 14px;
@@ -78,7 +78,7 @@ html, body {
   right: 15px;
   z-index: 20;
   color: white;
-  background: rgba(0,0,0,.6);
+  background: rgba(0,0,0,.60);
   padding: 7px 12px;
   border-radius: 20px;
   font-size: 14px;
@@ -90,7 +90,7 @@ html, body {
   transform: translateY(-50%);
   z-index: 20;
   border: none;
-  background: rgba(0,0,0,.5);
+  background: rgba(0,0,0,.50);
   color: white;
   width: 48px;
   height: 64px;
@@ -112,7 +112,7 @@ html, body {
 <body>
 
 <div id="viewer">
-  <img src="special5.png" alt="Today's Specials">
+  <img src="special6.png" alt="Today's Specials">
 </div>
 
 <button class="arrow" id="prev">‹</button>
@@ -128,37 +128,41 @@ html, body {
 </div>
 
 <script>
+
 const specials = [
   {
-    title: "Fig & Ginger Mule",
-    price: "$12",
+    title: "Junglecat",
+    price: "$13",
     description:
-      "Black Infusions fig vodka, lime, ginger beer.",
+      "Pueblo Viejo tequila, Campari, almond orgeat, pineapple, lime.",
     allergens: ""
   },
+
   {
-    title: "Baked Oysters",
-    price: "$18",
+    title: "Caviar Tater Tots",
+    price: "$26",
     description:
-      "Garlic herb butter, parmesan, crispy breadcrumbs, lemon.",
-    allergens:
-      "Allergens: Shellfish, dairy, gluten"
-  },
-  {
-    title: "Chilean Sea Bass",
-    price: "$42",
-    description:
-      "Brown butter miso, roasted delicata squash, broccolini.",
+      "Crispy potatoes, whipped crème fraîche, paddlefish, chive, smoked butter.",
     allergens:
       "Allergens: Fish, dairy"
   },
+
   {
-    title: "Chocolate Peanut Butter Tart",
+    title: "Swordfish Frites",
+    price: "$38",
+    description:
+      "Grilled swordfish, peppercorn cream sauce, truffle aioli, fries, sautéed green beans.",
+    allergens:
+      "Allergens: Fish, dairy"
+  },
+
+  {
+    title: "Warm Peach Cobbler",
     price: "$12",
     description:
-      "Dark chocolate ganache, peanut butter mousse, peanut brittle crunch, sea salt.",
+      "Brown butter biscuit, roasted peaches, caramel, vanilla ice cream.",
     allergens:
-      "Allergens: Dairy, peanuts, gluten, egg"
+      "Allergens: Egg, dairy, wheat"
   }
 ];
 
@@ -193,6 +197,8 @@ function previousPage() {
 
   showPage();
 }
+
+/* ARROW BUTTONS */
 
 document
   .getElementById("next")
@@ -233,13 +239,12 @@ viewer.addEventListener("touchend", function(e) {
     } else {
       previousPage();
     }
-
   }
 
 }, { passive: true });
 
 
-/* COMPUTER ARROW KEYS */
+/* KEYBOARD */
 
 document.addEventListener("keydown", function(e) {
 
@@ -254,6 +259,7 @@ document.addEventListener("keydown", function(e) {
 });
 
 showPage();
+
 </script>
 
 </body>
